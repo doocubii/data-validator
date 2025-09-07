@@ -1,0 +1,21 @@
+# Required packages for the data-validator libraries
+
+# Standard library dependencies (included in Python)
+# - re
+# - collections
+# - typing
+# - unicodedata
+# - os
+# - shutil
+# - zipfile
+# - tarfile
+# - hashlib
+# - json
+# - logging
+# - pathlib
+# - datetime
+# - calendar
+# - zoneinfo (Python 3.9+)
+
+# Note: All libraries use only Python standard library modules
+# No external dependencies required
